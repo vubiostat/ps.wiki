@@ -7,11 +7,9 @@ There are a number of IMSL routines used in the Fortran parts of the PS program.
 | invttail  | TIN  |
 | ldeltasi  | TIN  |
 | lpower| TIN  |
-| lsamples| TIN  |
-| mhor| TIN  |
-| mhpower  | TIN  |
-| mhsize| TIN  |
-| mhpower| TIN  |
-| mhsize| TIN  |
-| phi  | TIN  |
-| survrelh  | TIN  |
+| lsamples| ZREAL|
+| mhor| ZBREN|
+| mhpower  | ANORIN, ANORDF|
+| mhsize| ZBREN|
+| phi  | DERF, DERFC|
+| survrelh  | ?|
