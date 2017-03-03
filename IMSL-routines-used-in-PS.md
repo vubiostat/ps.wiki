@@ -3,14 +3,15 @@ There are a number of IMSL routines used in the Fortran parts of the PS program.
 
 | Fortran routine name  | IMSL routine(s) used  | Description |
 |---|---|---|
-| fisherest  | LSARG  | |
+| fisherest  | LSARG  |Solves a real general system of linear equations with iterative refinement |
 | invttail  | TIN  | evaluates the inverse of the Student's t cumulative distribution function|
 | ldeltasi  | TIN  | evaluates the inverse of the Student's t cumulative distribution function|
 | lpower| TIN  | evaluates the inverse of the Student's t cumulative distribution function|
-| lsamples| ZREAL| |
-| mhor| ZBREN| |
-| mhpower  | ANORIN, ANORDF| |
-| mhsize| ZBREN| |
+| lsamples| ZREAL|Finds the real zeros of a real function using Muller's method |
+| mhor| ZBREN|Finds a zero of a real function that changes sign in a given interval |
+| mhpower  | ANORIN|evaluates the inverse of the standard normal (Gaussian) cumulative distribution function |
+| mhpower  | ANORDF|evaluates the standard normal (Gaussian) cumulative distribution function |
+| mhsize| ZBREN|Finds a zero of a real function that changes sign in a given interval |
 | phi  | DERF, DERFC| |
 | survrelh  | ?| |
 | tcrvalue| ?| |
