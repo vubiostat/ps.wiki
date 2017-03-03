@@ -13,3 +13,9 @@ There are a number of IMSL routines used in the Fortran parts of the PS program.
 | mhsize| ZBREN|
 | phi  | DERF, DERFC|
 | survrelh  | ?|
+| tcrvalue| ?|
+| tcumfcn| ?|
+| tdeltasi| TIN|
+| tpower| TIN|
+| tsamples  | ?|
+| tsize| TIN|
