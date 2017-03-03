@@ -1,0 +1,3 @@
+* tsamplesize
+* tplower
+* tdeltasize
