@@ -12,7 +12,8 @@ There are a number of IMSL routines used in the Fortran parts of the PS program.
 | mhpower  | ANORIN|evaluates the inverse of the standard normal (Gaussian) cumulative distribution function |
 | mhpower  | ANORDF|evaluates the standard normal (Gaussian) cumulative distribution function |
 | mhsize| ZBREN|Finds a zero of a real function that changes sign in a given interval |
-| phi  | DERF, DERFC| |
+| phi  | DERF| evaluates the error function|
+| phi  |  DERFC| evaluates the complementary error function |
 | survrelh  | ?| |
 | tcrvalue| ?| |
 | tcumfcn| ?| |
