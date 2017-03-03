@@ -1,4 +1,4 @@
-I learning how to compile and link Fortran code.
+I am learning how to compile and link Fortran code.
 
 Compiles look like:
 
