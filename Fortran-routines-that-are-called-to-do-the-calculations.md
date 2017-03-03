@@ -1,3 +1,3 @@
 * tsamplesize
-* tplower
+* tpower
 * tdeltasize
