@@ -3,4 +3,4 @@ A place to put notes, comments, suggestions and questions about the Interface...
 * Put the "PS" logo on the application
 * Graphics button or link should open a new window (or tab if user chooses)
 * Need to think about the log that is kept of each session.  The log is updated with some information when the program starts and every time the user presses the Calculate and Graph button, recording the inputs and output of the calculation.  In the current program there is a tab.  In the new program there might just be a link that the user could click to bring up the log for saving or printing.
-* ![interface sketch](https://github.com/vubiostat/ps/blob/master/IMG_4879.JPG)
+* Here is an interface sketch from the 3/6/2017 meeting <br> ![interface sketch](https://github.com/vubiostat/ps/blob/master/IMG_4879.JPG)
