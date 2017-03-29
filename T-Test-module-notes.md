@@ -1,4 +1,4 @@
-There is a relatively simple calculation for power in for the t test.  However, sample size needs to be determined interactively since there is not a simple calculation.
+There is a relatively simple calculation for power for the t test.  However, sample size needs to be determined interactively since there is not a simple calculation.
 
 We might want to use R packages like 
 
