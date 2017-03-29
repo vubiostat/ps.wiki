@@ -2,6 +2,12 @@
 
 Add new meetings at the top of this topic.
 
+## 3/27/2017
+   * Jeremy showed off interface work
+   * Jeremy will probably change to angular from shiny for interface.  R will continue to be the back end.
+   * Next steps will be to make some interface changes and get calculations and real graphs working.
+   * Next meeting April 3rd at 11:15 AM in Bill's office
+
 ## 3/6/2017
    * William Dupont, Jeff Blume, Jeremy Stephens, Dale Plummer
    * Jeff made a sketch of interface proposal - interactivity, use of sliders, graphics by default emphasized
