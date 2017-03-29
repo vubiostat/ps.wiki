@@ -16,6 +16,6 @@ or
 
 Either of these will calculate sample size (n), detectable alternative (d), or power (power) in terms of all the other values.  I'm not sure what is the difference between power.t.test and pwr.t.test.
 
-If you look at my Fortran code for power, sample size, and detectable alternative (tpower. tsamplesize, and tdeltasize respectively) you'll see that tpower calculates directly.  Functions tsamplesize and tdeltasize iterate a function to find the sample size.  Using some R package that already does all of this might be easier and less error prone.
+If you look at my Fortran code for power, sample size, and detectable alternative (tpower, tsamplesize, and tdeltasize respectively) you'll see that tpower calculates directly.  Functions tsamplesize and tdeltasize iterate a function to find the sample size.  Using some R package that already does all of this might be easier and less error prone.
 
 I guess we want to consider how much required baggage we will depend on vs how hard it is to do what we want with just our own code.
