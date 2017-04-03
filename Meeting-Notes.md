@@ -3,7 +3,7 @@
 Add new meetings at the top of this topic.
 
 ## 4/3/2017
-   * Next steps : sliders, other 2 graphs
+   * Next steps : sliders, other 2 graphs, calculated value on result tab
    * Ideas (not TODOs) : graph options, help links, logos, resetting, saving, merging graphs, interactive graphs
 
 ## 3/27/2017
