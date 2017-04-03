@@ -2,6 +2,10 @@
 
 Add new meetings at the top of this topic.
 
+## 4/3/2017
+   * Next steps : sliders, other 2 graphs
+   * Ideas (not TODOs) : graph options, help links, logos, resetting, saving, merging graphs, interactive graphs
+
 ## 3/27/2017
    * Jeremy showed off interface work
    * Jeremy will probably change to angular from shiny for interface.  R will continue to be the back end.
