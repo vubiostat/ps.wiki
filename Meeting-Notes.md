@@ -2,6 +2,11 @@
 
 Add new meetings at the top of this topic.
 
+## 4/10/2017
+   * Talked about logos.
+   * Jeremy will get functions from Jeffrey.  Done 4/10/2017)
+   * What about the 3rd graph (effect size vs precision)?  Still needs to be discussed.
+   * ~~Slider locks~~
 ## 4/3/2017
    * Next steps : sliders, other 2 graphs, calculated value on result tab
    * Ideas (not TODOs) : graph options, help links, logos, resetting, saving, merging graphs, interactive graphs
