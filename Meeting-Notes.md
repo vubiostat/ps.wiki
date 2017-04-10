@@ -4,7 +4,7 @@ Add new meetings at the top of this topic.
 
 ## 4/10/2017
    * Talked about logos.
-   * Jeremy will get functions from Jeffrey.  Done 4/10/2017)
+   * Jeremy will get functions from Jeffrey.  (done 4/10/2017)
    * What about the 3rd graph (effect size vs precision)?  Still needs to be discussed.
    * ~~Slider locks~~
    * Display difference in means as one value, not two and calculate
