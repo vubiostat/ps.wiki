@@ -2,6 +2,21 @@
 
 Add new meetings at the top of this topic.
 
+## 6/26/2017
+We would like to have the t-test tab as complete as possible by 1 Oct 2017.  Here are a list of thing that should be in the 1 Oct version.  Not in order of importance except that items at the end of the list are less critical.
+   * log file
+   * keep extensibility always in mind
+   * save out graph or copy & paste
+   * build up multi-line graphs ("+")
+   * complete paired & independent t-tests.  Make sure calculations are correct.
+   * remove unwanted graph components (e.g. red dot)
+   * line colors
+   * custom x and y axis titles
+   * number and arrangement of tic marks
+   * settable aspect ratio for graphs
+   * tab or accordion structure for options
+   * feasibility of detecting graph components for modification
+
 ## 4/10/2017
    * Talked about logos.
    * Jeremy will get functions from Jeffrey.  (done 4/10/2017)
