@@ -3,7 +3,7 @@
 Add new meetings at the top of this topic.
 
 ## 6/26/2017
-We would like to have the t-test tab as complete as possible by 1 Oct 2017.  Here are a list of thing that should be in the 1 Oct version.  Not in order of importance except that items at the end of the list are less critical.
+We would like to have the t-test tab as complete as possible by 1 Oct 2017.  Here are a list of things that should be in the 1 Oct version.  Not in order of importance except that items at the end of the list are less critical.
    * log file
    * keep extensibility always in mind
    * save out graph or copy & paste
